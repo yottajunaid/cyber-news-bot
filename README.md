@@ -1,51 +1,57 @@
 ## Latest Cybersecurity News
 
-*Last updated: Sun, 29 Nov 2026 17:42:49 +0530*
+*Last updated: Mon, 30 Nov 2026 19:44:56 +0530*
 
-### 1. pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
+### 1. Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
 
-Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.
+A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.
 
-"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in response to a number of posts on Reddit. "Unfortunately, a small number of pCloud Pass user email
+The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.
 
-[Read more](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
+The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a
 
----
-
-### 2. Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign
-
-A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.
-
-The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand
-
-[Read more](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
+[Read more](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
 
 ---
 
-### 3. Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control
+### 2. ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
 
-Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.
+China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
 
-The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool ("snipp.codes-team[.]com"), from where a Microsoft-signed installer called "Snipping-Tool.exe" is
+"The platform and related projects have been permanently removed from open source communities such as GitHub," ThreatBook said in a
 
-[Read more](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
-
----
-
-### 4. How to Keep Your Security Picture Current When Attackers Move at AI Speed
-
-Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,
-
-[Read more](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
+[Read more](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
 
 ---
 
-### 5. Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware
+### 3. Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
 
-Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.
+RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.
 
-"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed
+In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an
 
-[Read more](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
+[Read more](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
+
+---
+
+### 4. Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
+
+Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
+
+The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote
+
+[Read more](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)
+
+---
+
+### 5. Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+
+A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.
+
+The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.
+
+"An Erlang/OTP TLS client configured with full server authentication completes a
+
+[Read more](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
 
 ---
