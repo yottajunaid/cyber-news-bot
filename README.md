@@ -1,57 +1,55 @@
 ## Latest Cybersecurity News
 
-*Last updated: Mon, 30 Nov 2026 19:44:56 +0530*
+*Last updated: Wed, 02 Dec 2026 03:10:23 +0530*
 
-### 1. Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
+### 1. WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
 
-A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.
+Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.
 
-The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.
+"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at
 
-The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a
-
-[Read more](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
+[Read more](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
 
 ---
 
-### 2. ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
+### 2. Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
 
-China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
+AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.
 
-"The platform and related projects have been permanently removed from open source communities such as GitHub," ThreatBook said in a
+The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab
 
-[Read more](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
-
----
-
-### 3. Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
-
-RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.
-
-In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an
-
-[Read more](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
+[Read more](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
 
 ---
 
-### 4. Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
+### 3. Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
 
-Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
+A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.
 
-The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote
+After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs
 
-[Read more](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)
+[Read more](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
 
 ---
 
-### 5. Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+### 4. Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
 
-A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.
+Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.
 
-The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.
+Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559
 
-"An Erlang/OTP TLS client configured with full server authentication completes a
+[Read more](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
 
-[Read more](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
+---
+
+### 5. 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
+
+Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.
+
+Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.
+
+Hiring more
+
+[Read more](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
 
 ---
