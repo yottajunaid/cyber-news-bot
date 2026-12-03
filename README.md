@@ -1,55 +1,58 @@
 ## Latest Cybersecurity News
 
-*Last updated: Wed, 02 Dec 2026 03:10:23 +0530*
+*Last updated: Thu, 03 Dec 2026 07:43:50 +0530*
 
-### 1. WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
+### 1. Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
 
-Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.
+Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
 
-"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at
+They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.
 
-[Read more](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+Two of them could be
 
----
-
-### 2. Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
-
-AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.
-
-The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab
-
-[Read more](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+[Read more](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
 
 ---
 
-### 3. Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
+### 2. HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
 
-A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.
+Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
 
-After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs
+The vulnerabilities are listed below -
 
-[Read more](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
 
----
+  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that
 
-### 4. Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
-
-Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.
-
-Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559
-
-[Read more](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
+[Read more](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
 
 ---
 
-### 5. 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
+### 3. New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
 
-Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.
+The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
 
-Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.
+The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix
 
-Hiring more
+[Read more](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
 
-[Read more](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
+---
+
+### 4. Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI
+
+Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.
+
+People get so wrapped up in the complexity of these technologies that they
+
+[Read more](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html)
+
+---
+
+### 5. New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
+
+Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.
+
+Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity
+
+[Read more](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
 
 ---
