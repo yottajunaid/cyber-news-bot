@@ -1,58 +1,55 @@
 ## Latest Cybersecurity News
 
-*Last updated: Thu, 03 Dec 2026 07:43:50 +0530*
+*Last updated: Fri, 04 Dec 2026 09:20:04 +0530*
 
-### 1. Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
+### 1. Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
 
-Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
 
-They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.
+The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been
 
-Two of them could be
-
-[Read more](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+[Read more](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
 ---
 
-### 2. HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
+### 2. Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
 
-Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
+A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
 
-The vulnerabilities are listed below -
+The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.
 
-
-  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that
-
-[Read more](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
+[Read more](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
 
 ---
 
-### 3. New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
+### 3. ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories
 
-The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
+It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.
 
-The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix
+Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,
 
-[Read more](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
-
----
-
-### 4. Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI
-
-Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.
-
-People get so wrapped up in the complexity of these technologies that they
-
-[Read more](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html)
+[Read more](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
 
 ---
 
-### 5. New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
+### 4. Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password
 
-Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.
+A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.
 
-Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity
+The one requirement is network access to the controller's online services, the interface used to program and manage it.
 
-[Read more](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+Thirteen of the 26 affected products have a fixed version
+
+[Read more](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
+
+---
+
+### 5. 8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware
+
+An "active and evolving" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.
+
+The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion
+
+[Read more](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
 
 ---
