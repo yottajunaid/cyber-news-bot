@@ -1,55 +1,61 @@
 ## Latest Cybersecurity News
 
-*Last updated: Fri, 04 Dec 2026 09:20:04 +0530*
+*Last updated: Sat, 05 Dec 2026 17:34:44 +0530*
 
-### 1. Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+### 1. Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
 
-The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been
+From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a
 
-[Read more](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
-
----
-
-### 2. Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
-
-A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
-
-The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.
-
-[Read more](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
+[Read more](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
 
 ---
 
-### 3. ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories
+### 2. The State of Cybersecurity in the Age of AI
 
-It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.
+Insights and innovations from the companies shaping what comes next
 
-Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,
+Featuring:
 
-[Read more](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
+Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations
 
----
-
-### 4. Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password
-
-A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.
-
-The one requirement is network access to the controller's online services, the interface used to program and manage it.
-
-Thirteen of the 26 affected products have a fixed version
-
-[Read more](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
+[Read more](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
 
 ---
 
-### 5. 8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware
+### 3. Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
 
-An "active and evolving" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.
+The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
 
-The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion
+The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
 
-[Read more](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
+
+  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which
+
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+
+---
+
+### 4. Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months
+
+A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.
+
+The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics
+
+[Read more](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+
+---
+
+### 5. CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-80325 (CVSS score: 9.3)
+
+[Read more](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 
 ---
