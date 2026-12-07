@@ -1,58 +1,57 @@
 ## Latest Cybersecurity News
 
-*Last updated: Sun, 06 Dec 2026 17:02:25 +0530*
+*Last updated: Mon, 07 Dec 2026 19:33:32 +0530*
 
-### 1. OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
+### 1. The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
 
-Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
+Attackers using AI only have to change one thing to beat a single-stage detection.
 
-"The weaknesses are in the underlying mathematics and have always existed," the companies said. According to
+An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across
 
-[Read more](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
-
----
-
-### 2. FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
-
-Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
-
-[Read more](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
+[Read more](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
 
 ---
 
-### 3. Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+### 2. TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
 
-Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
+TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
 
-From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a
+The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.
 
-[Read more](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+"Successful exploitation could allow an attacker to execute code on affected devices over a network.
 
----
-
-### 4. The State of Cybersecurity in the Age of AI
-
-Insights and innovations from the companies shaping what comes next
-
-Featuring:
-
-Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations
-
-[Read more](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+[Read more](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
 
 ---
 
-### 5. Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
+### 3. Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware
 
-The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
+Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.
 
-The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
+"Poland was ruled for years by an organized criminal group," Tusk wrote in an X post, referring to the Law and Justice (
 
+[Read more](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html)
 
-  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which
+---
 
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+### 4. Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
+
+Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
+
+Targets of the spear-phishing attacks primarily include government entities, telecommunications
+
+[Read more](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
+
+---
+
+### 5. New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+
+Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
+
+A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.
+
+The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects
+
+[Read more](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
 
 ---
