@@ -1,57 +1,60 @@
 ## Latest Cybersecurity News
 
-*Last updated: Mon, 07 Dec 2026 19:33:32 +0530*
+*Last updated: Tue, 08 Dec 2026 17:02:46 +0530*
 
-### 1. The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
+### 1. 5 AI Attacks of 2026: What to Test on Your Website Now
 
-Attackers using AI only have to change one thing to beat a single-stage detection.
+TL;DR
 
-An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across
 
-[Read more](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
+  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.
+  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.
+  See what your web app exposes. Start your 30-day free trial →
 
----
+The systems in these attacks were familiar:
 
-### 2. TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
-
-TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
-
-The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.
-
-"Successful exploitation could allow an attacker to execute code on affected devices over a network.
-
-[Read more](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+[Read more](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html)
 
 ---
 
-### 3. Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware
+### 2. Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
 
-Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.
+A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.
 
-"Poland was ruled for years by an organized criminal group," Tusk wrote in an X post, referring to the Law and Justice (
+The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than
 
-[Read more](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html)
-
----
-
-### 4. Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
-
-Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
-
-Targets of the spear-phishing attacks primarily include government entities, telecommunications
-
-[Read more](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
+[Read more](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
 
 ---
 
-### 5. New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+### 3. Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec
 
-Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
+Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.
 
-A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.
+One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time
 
-The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects
+[Read more](https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html)
 
-[Read more](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
+---
+
+### 4. HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack
+
+HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.
+
+The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.
+
+So far, "we have not identified evidence that
+
+[Read more](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html)
+
+---
+
+### 5. WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+
+Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.
+
+Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp said in a blog post. "Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in
+
+[Read more](https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html)
 
 ---
