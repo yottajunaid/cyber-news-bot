@@ -1,60 +1,53 @@
 ## Latest Cybersecurity News
 
-*Last updated: Tue, 08 Dec 2026 17:02:46 +0530*
+*Last updated: Wed, 09 Dec 2026 20:56:13 +0530*
 
-### 1. 5 AI Attacks of 2026: What to Test on Your Website Now
+### 1. 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
 
-TL;DR
+A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.
 
+glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through
 
-  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.
-  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.
-  See what your web app exposes. Start your 30-day free trial →
-
-The systems in these attacks were familiar:
-
-[Read more](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html)
+[Read more](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
 
 ---
 
-### 2. Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
+### 2. New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
 
-A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.
+Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.
 
-The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than
+The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls
 
-[Read more](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
-
----
-
-### 3. Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec
-
-Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.
-
-One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time
-
-[Read more](https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html)
+[Read more](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
 
 ---
 
-### 4. HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack
+### 3. Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
 
-HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.
+Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
 
-The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.
+The escape worked in gVisor's default configuration, and the last fix was shipped last week.
 
-So far, "we have not identified evidence that
+Operators who run untrusted containers on gVisor
 
-[Read more](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html)
+[Read more](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
 
 ---
 
-### 5. WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+### 4. The Top 5 Predictions for AI Penetration Testing in 2027
 
-Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.
+For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual
 
-Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp said in a blog post. "Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in
+[Read more](https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html)
 
-[Read more](https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html)
+---
+
+### 5. Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
+
+A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
+
+The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core
+
+[Read more](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 
 ---
