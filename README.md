@@ -1,8 +1,18 @@
 ## Latest Cybersecurity News
 
-*Last updated: Sun, 13 Dec 2026 00:22:34 +0530*
+*Last updated: Sun, 13 Dec 2026 23:25:37 +0530*
 
-### 1. Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
+### 1. China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200
+
+A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.
+
+The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,
+
+[Read more](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
+
+---
+
+### 2. Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
 
 A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
 
@@ -12,7 +22,7 @@ It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older t
 
 ---
 
-### 2. HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+### 3. HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
 
 A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
 
@@ -22,7 +32,7 @@ HCP Terraform is the company's hosted Terraform service. It has been offline sin
 
 ---
 
-### 3. NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+### 4. NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
 
 Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
 
@@ -32,7 +42,7 @@ On one server, the first command came about a second after the server compiled t
 
 ---
 
-### 4. Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+### 5. Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
 
 Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
 
@@ -41,15 +51,5 @@ Because the code arrives from the operators, the backdoor's behavior is set afte
 The company's threat
 
 [Read more](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
-
----
-
-### 5. Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
-
-Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
-
-The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve
-
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 
 ---
