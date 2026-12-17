@@ -1,61 +1,59 @@
 ## Latest Cybersecurity News
 
-*Last updated: Wed, 16 Dec 2026 19:35:54 +0530*
+*Last updated: Thu, 17 Dec 2026 13:52:42 +0530*
 
-### 1. Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
+### 1. To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17
 
-An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.
+The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.
 
-Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.
+The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
 
-Whether the attacker obtained any secret is unresolved. No tampered software release has turned
+"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions," the
 
-[Read more](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
-
----
-
-### 2. Rebuild the planet
-
-For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.
-
-I hope I’m not making that mistake again right now.
-
-Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in
-
-[Read more](https://thehackernews.com/2026/12/rebuild-planet.html)
+[Read more](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
 
 ---
 
-### 3. GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
+### 2. Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
 
-GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
+Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.
 
-The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.
+The appliances filter an organization's email. The company has released a patch and said it has "identified exploitation activity affecting a limited number of ESG appliances."
 
-"This release addresses the security issue CVE-2026-151084, a vulnerability
+The flaw, tracked
 
-[Read more](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
-
----
-
-### 4. Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
-
-Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.
-
-The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.
-
-"SAP NetWeaver AS ABAP and ABAP
-
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
 
 ---
 
-### 5. New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data
+### 3. Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing
 
-A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.
+Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.
 
-According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The
+The activity, observed by Proofpoint between November 2025 and September 2026, revolves
 
-[Read more](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
+[Read more](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html)
+
+---
+
+### 4. Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
+
+Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
+
+Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.
+
+"The incident that
+
+[Read more](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+
+---
+
+### 5. Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data
+
+Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
+
+The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached
+
+[Read more](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
 
 ---
