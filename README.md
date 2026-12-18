@@ -1,59 +1,59 @@
 ## Latest Cybersecurity News
 
-*Last updated: Thu, 17 Dec 2026 13:52:42 +0530*
+*Last updated: Fri, 18 Dec 2026 14:44:42 +0530*
 
-### 1. To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17
+### 1. CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
 
-The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
 
-The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
+The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in
 
-"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions," the
-
-[Read more](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
+[Read more](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
 ---
 
-### 2. Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
+### 2. 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft
 
-Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.
+An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
 
-The appliances filter an organization's email. The company has released a patch and said it has "identified exploitation activity affecting a limited number of ESG appliances."
+The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
 
-The flaw, tracked
+The company disclosed the theft on
 
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
-
----
-
-### 3. Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing
-
-Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.
-
-The activity, observed by Proofpoint between November 2025 and September 2026, revolves
-
-[Read more](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html)
+[Read more](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
 
 ---
 
-### 4. Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
+### 3. Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
 
-Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
+Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
 
-Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.
+Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is
 
-"The incident that
-
-[Read more](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
 
 ---
 
-### 5. Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data
+### 4. Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
 
-Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
+ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
 
-The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached
+Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
 
-[Read more](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
+"
+
+[Read more](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+
+---
+
+### 5. SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+
+SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+
+"The management console REST API of SonicWall SMA 1000 Series appliances
+
+[Read more](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
 
 ---
