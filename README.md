@@ -1,59 +1,60 @@
 ## Latest Cybersecurity News
 
-*Last updated: Fri, 18 Dec 2026 14:44:42 +0530*
+*Last updated: Sat, 19 Dec 2026 14:06:43 +0530*
 
-### 1. CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
+### 1. Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
 
-The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in
+The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
 
-[Read more](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the
 
----
-
-### 2. 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft
-
-An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
-
-The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
-
-The company disclosed the theft on
-
-[Read more](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
+[Read more](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
 
 ---
 
-### 3. Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
+### 2. Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
 
-Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
+Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
 
-Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is
+"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.
 
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
+The company has described Interests as
 
----
-
-### 4. Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
-
-ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
-
-Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
-
-"
-
-[Read more](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+[Read more](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
 
 ---
 
-### 5. SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+### 3. Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
 
-SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
 
-The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux
 
-"The management console REST API of SonicWall SMA 1000 Series appliances
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
 
-[Read more](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+---
+
+### 4. New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+
+ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
+
+"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia
+
+[Read more](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+
+---
+
+### 5. Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+
+Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
+
+The list of exploited vulnerabilities is below -
+
+
+  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and
+
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
 
 ---
