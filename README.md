@@ -1,6 +1,6 @@
 ## Latest Cybersecurity News
 
-*Last updated: Sat, 19 Dec 2026 14:06:43 +0530*
+*Last updated: Sun, 20 Dec 2026 14:24:10 +0530*
 
 ### 1. Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
 
