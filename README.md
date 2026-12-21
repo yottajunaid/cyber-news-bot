@@ -1,8 +1,38 @@
 ## Latest Cybersecurity News
 
-*Last updated: Sun, 20 Dec 2026 14:24:10 +0530*
+*Last updated: Mon, 21 Dec 2026 16:31:23 +0530*
 
-### 1. Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+### 1. Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps
+
+Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.
+
+The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating
+
+[Read more](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
+
+---
+
+### 2. Your Post-Quantum Migration Needs Five Deadlines
+
+Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.
+
+Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and
+
+[Read more](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
+
+---
+
+### 3. FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist
+
+The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.
+
+"TraderTraitor actors operated a fictitious company, 'CITA
+
+[Read more](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html)
+
+---
+
+### 4. Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
 
 A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
 
@@ -14,7 +44,7 @@ A kernel fix has been available since October. Horn ran the test on a modified k
 
 ---
 
-### 2. Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+### 5. Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
 
 Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
 
@@ -23,38 +53,5 @@ Meta is introducing a new optional feature called Interests to its Muse artifici
 The company has described Interests as
 
 [Read more](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
-
----
-
-### 3. Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
-
-The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux
-
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
-
----
-
-### 4. New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
-
-ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
-
-"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia
-
-[Read more](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
-
----
-
-### 5. Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
-
-Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
-
-The list of exploited vulnerabilities is below -
-
-
-  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and
-
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
 
 ---
