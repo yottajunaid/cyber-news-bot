@@ -1,61 +1,59 @@
 ## Latest Cybersecurity News
 
-*Last updated: Tue, 22 Dec 2026 15:24:15 +0530*
+*Last updated: Wed, 23 Dec 2026 15:18:50 +0530*
 
-### 1. OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
+### 1. Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins
 
-OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.
+The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.
 
-The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.
+The attacker got into the cloud database service last week through a
 
-The default firewall blocks access to the web server from the internet, so with standard
-
-[Read more](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+[Read more](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
 
 ---
 
-### 2. U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
+### 2. WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats
 
-The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
+WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
 
-The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two
+The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.
 
-[Read more](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
+Those chats are encrypted
 
----
-
-### 3. Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
-
-Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.
-
-The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.
-
-The iPhone maker said the issue was addressed by restricting
-
-[Read more](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+[Read more](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
 
 ---
 
-### 4. Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
+### 3. Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created
 
-Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.
+Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.
 
-The campaign is being tracked by the tech giant under the moniker Storm-3429.
+That means replacing the stolen credentials alone can leave the attackers a way back in.
 
-"The activity involved unauthorized access and use of application credentials used to access
+The company matched key IDs recorded in later successful sign-ins to client secrets that
 
-[Read more](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+[Read more](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
 
 ---
 
-### 5. ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants
+### 4. Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
 
-Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets.
+The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
 
-"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert.
+The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
 
-"We are treating this matter as a high priority and are working
+The attacker also read or
 
-[Read more](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
+[Read more](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+
+---
+
+### 5. New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
+
+Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
+
+The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure
+
+[Read more](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
 
 ---
