@@ -1,59 +1,59 @@
 ## Latest Cybersecurity News
 
-*Last updated: Wed, 23 Dec 2026 15:18:50 +0530*
+*Last updated: Thu, 24 Dec 2026 15:51:11 +0530*
 
-### 1. Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins
+### 1. Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
 
-The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.
+Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.
 
-The attacker got into the cloud database service last week through a
+According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for
 
-[Read more](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
-
----
-
-### 2. WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats
-
-WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
-
-The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.
-
-Those chats are encrypted
-
-[Read more](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
+[Read more](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
 
 ---
 
-### 3. Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created
+### 2. Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
 
-Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.
+Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
 
-That means replacing the stolen credentials alone can leave the attackers a way back in.
+The three critical-severity security flaws are listed below -
 
-The company matched key IDs recorded in later successful sign-ins to client secrets that
 
-[Read more](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
+  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.
 
----
-
-### 4. Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
-
-The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
-
-The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
-
-The attacker also read or
-
-[Read more](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+[Read more](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
 ---
 
-### 5. New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
+### 3. Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
 
-Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
+Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
 
-The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure
+An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.
 
-[Read more](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
+[Read more](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+
+---
+
+### 4. Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function
+
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+
+---
+
+### 5. Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
+
+Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
+
+In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all
+
+[Read more](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
 ---
