@@ -1,59 +1,53 @@
 ## Latest Cybersecurity News
 
-*Last updated: Thu, 24 Dec 2026 15:51:11 +0530*
+*Last updated: Fri, 25 Dec 2026 15:11:13 +0530*
 
-### 1. Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+### 1. Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
 
-Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.
+Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
 
-According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for
+"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA
 
-[Read more](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
-
----
-
-### 2. Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
-
-Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
-
-The three critical-severity security flaws are listed below -
-
-
-  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.
-
-[Read more](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+[Read more](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
 
 ---
 
-### 3. Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
+### 2. Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
 
-Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
+An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
 
-An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.
+The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices
 
-[Read more](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
-
----
-
-### 4. Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-
-  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function
-
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+[Read more](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
 
 ---
 
-### 5. Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
+### 3. iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
 
-Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
+A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
 
-In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
 
-[Read more](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+Research by the
+
+[Read more](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+
+---
+
+### 4. Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+
+A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI
+
+[Read more](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+
+---
+
+### 5. Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+
+Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job
+
+[Read more](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
 
 ---
