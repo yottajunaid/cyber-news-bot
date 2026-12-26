@@ -1,53 +1,57 @@
 ## Latest Cybersecurity News
 
-*Last updated: Fri, 25 Dec 2026 15:11:13 +0530*
+*Last updated: Sat, 26 Dec 2026 15:21:02 +0530*
 
-### 1. Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+### 1. Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
 
-Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
+Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
 
-"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA
+The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.
 
-[Read more](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+In a small number of cases, the breach also led
 
----
-
-### 2. Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
-
-An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
-
-The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices
-
-[Read more](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+[Read more](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
 ---
 
-### 3. iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
+### 2. WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
 
-A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
 
-Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
+According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a
 
-Research by the
-
-[Read more](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+[Read more](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
 
 ---
 
-### 4. Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+### 3. INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
 
-A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI
+A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
 
-[Read more](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance
+
+[Read more](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 
 ---
 
-### 5. Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+### 4. Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
 
-Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.
 
-The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job
+"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and
 
-[Read more](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+[Read more](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+
+---
+
+### 5. Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+
+Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
+
+It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
+
+"Earlier this morning we detected a deposit processing bug that was exploited
+
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 
 ---
