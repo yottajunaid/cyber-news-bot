@@ -1,57 +1,57 @@
 ## Latest Cybersecurity News
 
-*Last updated: Mon, 28 Dec 2026 16:58:12 +0530*
+*Last updated: Tue, 29 Dec 2026 17:17:42 +0530*
 
-### 1. Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups
+### 1. New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
 
-A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.
+A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.
 
-The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw
+The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's
 
-[Read more](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
-
----
-
-### 2. Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
-
-An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
-
-The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,
-
-[Read more](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+[Read more](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
 
 ---
 
-### 3. Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+### 2. Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
 
-A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
+Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.
 
-The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.
+The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.
 
-The vulnerability, tracked as
+It has been described as a shortcoming arising from the use of unvalidated external
 
-[Read more](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
-
----
-
-### 4. Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
-
-Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.
-
-HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can
-
-[Read more](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
+[Read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 
 ---
 
-### 5. Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks
+### 3. A Defensive Framework to Mitigate Agentic Attacks
 
-Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
+The intrusion attack no longer needs a person
 
-The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.
+Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and
 
-The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the
+[Read more](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
 
-[Read more](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
+---
+
+### 4. CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerabilities are listed below -
+
+[Read more](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+
+---
+
+### 5. Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
+
+A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.
+
+According to Pluto Security,
+
+[Read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
 
 ---
