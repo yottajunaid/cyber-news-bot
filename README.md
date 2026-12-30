@@ -1,57 +1,60 @@
 ## Latest Cybersecurity News
 
-*Last updated: Tue, 29 Dec 2026 17:17:42 +0530*
+*Last updated: Wed, 30 Dec 2026 16:21:50 +0530*
 
-### 1. New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
+### 1. New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions
 
-A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.
+Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.
 
-The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's
+According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and
 
-[Read more](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
-
----
-
-### 2. Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
-
-Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.
-
-The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.
-
-It has been described as a shortcoming arising from the use of unvalidated external
-
-[Read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+[Read more](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
 
 ---
 
-### 3. A Defensive Framework to Mitigate Agentic Attacks
+### 2. Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos
 
-The intrusion attack no longer needs a person
+An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.
 
-Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and
+The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,
 
-[Read more](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
-
----
-
-### 4. CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-[Read more](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+[Read more](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
 
 ---
 
-### 5. Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
+### 3. CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
 
-A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
 
-The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.
+Details of the flaws are below -
 
-According to Pluto Security,
 
-[Read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external
+
+[Read more](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+
+---
+
+### 4. Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
+
+An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
+
+The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.
+
+The demo gave visitors administrator credentials for
+
+[Read more](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+
+---
+
+### 5. Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
+
+Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
+
+The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
+
+"The attacker exploited a vulnerability involving an employee
+
+[Read more](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
 
 ---
