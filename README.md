@@ -1,60 +1,60 @@
 ## Latest Cybersecurity News
 
-*Last updated: Wed, 30 Dec 2026 16:21:50 +0530*
+*Last updated: Thu, 31 Dec 2026 16:58:19 +0530*
 
-### 1. New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions
+### 1. GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
 
-Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.
+GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.
 
-According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and
+"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows," Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.
 
-[Read more](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
+"We took
 
----
-
-### 2. Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos
-
-An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.
-
-The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,
-
-[Read more](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
+[Read more](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 
 ---
 
-### 3. CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
+### 2. Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.
 
-Details of the flaws are below -
+The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.
 
+There is no evidence that the incident had any material impact, with no source code, customer or
 
-  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external
-
-[Read more](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
-
----
-
-### 4. Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
-
-An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
-
-The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.
-
-The demo gave visitors administrator credentials for
-
-[Read more](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+[Read more](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 
 ---
 
-### 5. Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
+### 3. CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
 
-Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
 
-The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
+The Trellix HX Console flaws added to the KEV catalog are listed below -
 
-"The attacker exploited a vulnerability involving an employee
 
-[Read more](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
+  CVE-2026-107101 (CVSS score: 9.2) - An
+
+[Read more](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+
+---
+
+### 4. Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices
+
+Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.
+
+To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher
+
+[Read more](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
+
+---
+
+### 5. NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries
+
+The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.
+
+Deprecation means the agency now advises moving off the two
+
+[Read more](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
 
 ---
